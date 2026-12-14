@@ -1,0 +1,38 @@
+{
+  "identificador": "arbolado-2026",
+  "titulo": "Arbolado urbano 2026",
+  "descripcion": "Árboles plantados en Río Cuarto durante 2026 con el programa Forestando, georreferenciados por barrio, especie y tipo de instalación.",
+  "fecha_creacion": "2026-12-14",
+  "tematica": "Ambiente — arbolado urbano",
+  "autoria": [
+    "Dir. de Estadística, Control de Calidad y Procesos"
+  ],
+  "contacto": "datos@riocuarto.gov.ar",
+  "datasets": [
+    {
+      "nombre": "Árboles plantados 2026 por barrio, especie y tipo de instalación",
+      "fuente": "Coordinación de Ambiente — Planilla de registro del programa Forestando, hoja 2026 (columnas Coordenadas, Especie, Cantidad e Instalación), agregada por barrio.",
+      "periodo": "2026",
+      "actualizacion": "manual"
+    },
+    {
+      "nombre": "Lugares de plantación 2026 (puntos)",
+      "fuente": "Coordinación de Ambiente — Planilla de registro del programa Forestando, hoja 2026 (columnas Coordenadas, Especie, Cantidad e Instalación), un punto por coordenada",
+      "periodo": "2026",
+      "actualizacion": "manual"
+    },
+    {
+      "nombre": "Límites de barrios de Río Cuarto",
+      "fuente": "Capa 2026_barrios_estandarizados (vecinales estandarizadas, POSGAR 98 / Argentina 4), convertida a GeoJSON WGS84",
+      "periodo": "2026",
+      "actualizacion": "manual"
+    }
+  ],
+  "sensibilidad": "bajo",
+  "ods": [
+    11,
+    13,
+    15
+  ],
+  "modo_datos": "estatico"
+}

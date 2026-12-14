@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <title>Arbolado urbano 2026 — Gobierno de Río Cuarto</title>
+  <meta name="description" content="Árboles plantados en Río Cuarto durante 2026 (programa Forestando), georreferenciados por barrio, especie y tipo de instalación.">
+  <meta name="author" content="Dir. de Estadística, Control de Calidad y Procesos — Gobierno de Río Cuarto">
+  <meta name="dcterms.modified" content="2026-12">
+  <meta name="ods" content="11, 13, 15">
+
+  <!-- Aplica el tema guardado ANTES de pintar la página, para que no se vea
+       primero claro y después oscuro (o al revés) por un instante. No se toca. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('tablero-tema');
+        if (t === 'claro' || t === 'oscuro') { document.documentElement.setAttribute('data-tema', t); }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- El design system compartido. No hace falta tocar estas líneas. -->
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/iconos.css">
+  <link rel="stylesheet" href="js/vendor/leaflet/leaflet.css">
+
+  <!-- Los estilos propios de ESTE tablero. Va último para poder ajustar
+       lo de arriba. Es el archivo donde escribís tu CSS. -->
+  <link rel="stylesheet" href="css/tablero.css">
+</head>
+<body>
+
+  <!-- ================= HEADER (igual en todos los tableros) ================ -->
+  <header class="encabezado">
+    <div class="contenedor">
+      <img class="logo" src="assets/img/logo-gobierno.webp" alt="Gobierno de Río Cuarto">
+      <span class="separador" aria-hidden="true"></span>
+      <div class="titulos">
+        <h1>Sec. Obras y Servicios Públicos</h1>
+        <p>Coord. de Ambiente</p>
+      </div>
+
+      <!-- Interruptor de modo claro/oscuro. Igual en todos los tableros: no se toca. -->
+      <button type="button" class="boton-tema" id="boton-tema" aria-label="Cambiar entre modo claro y oscuro">
+        <svg class="icono-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>
+        </svg>
+        <svg class="icono-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================= CONTENIDO ================================== -->
+  <main>
+    <div class="contenedor">
+
+      <section class="intro">
+        <h2>Arbolado urbano 2026</h2>
+        <p class="bajada">Cuántos árboles se plantaron en la ciudad durante 2026 con el programa Forestando, en qué barrios, de qué especies y cómo se instalaron.</p>
+        <p class="actualizado"><span class="icono" aria-hidden="true">update</span> Datos de 2026, actualizados a diciembre de 2026.</p>
+      </section>
+
+      <div class="aviso aviso--alerta" id="aviso-ejemplo" hidden>
+        <span class="icono" aria-hidden="true">warning</span>
+        <p><strong>Datos de ejemplo.</strong> Las cantidades de este tablero son inventadas, para probar el diseño.</p>
+      </div>
+
+      <form class="filtros" id="filtros" aria-label="Filtros del tablero">
+        <div class="filtro">
+          <label for="f-especie">Especie</label>
+          <select id="f-especie"><option value="">Todas las especies</option></select>
+        </div>
+        <div class="filtro">
+          <label for="f-barrio">Barrio</label>
+          <select id="f-barrio"><option value="">Todos los barrios</option></select>
+        </div>
+        <div class="filtro">
+          <label for="f-instalacion">Instalación</label>
+          <select id="f-instalacion"><option value="">Todos los tipos</option></select>
+        </div>
+        <div class="filtro filtro--casilla">
+          <label for="f-puntos"><input type="checkbox" id="f-puntos" checked> Mostrar plantaciones en el mapa</label>
+        </div>
+        <button type="reset" class="boton boton--secundario"><span class="icono" aria-hidden="true">filter_alt_off</span> Limpiar filtros</button>
+      </form>
+
+      <section class="indicadores" id="indicadores" aria-label="Indicadores principales" aria-live="polite"></section>
+
+      <div class="panel panel--mapa">
+        <h3>Árboles plantados por barrio</h3>
+        <p class="nota" id="nota-mapa">Pasá el cursor sobre un barrio para ver la cantidad.</p>
+        <p class="nota leyenda-puntos"><span class="punto-muestra" aria-hidden="true"></span> Cada punto es un lugar de plantación; cuanto más grande, más árboles. Pasá el cursor para ver especies y cantidades.</p>
+        <div class="mapa mapa--alto" id="mapa-barrios" role="region" aria-label="Mapa de Río Cuarto con la cantidad de árboles plantados en 2026 en cada barrio y un punto por cada lugar de plantación. Los totales por barrio están en la tabla de abajo."></div>
+      </div>
+
+      <div class="grilla">
+        <div class="panel">
+          <h3>Por especie</h3>
+          <p class="nota">Árboles plantados, de mayor a menor</p>
+          <div class="grafico grafico--alto" id="g-especies" role="img" aria-label="Gráfico de barras: árboles plantados por especie"></div>
+        </div>
+        <div class="panel">
+          <h3>Por tipo de instalación</h3>
+          <p class="nota">Línea de vereda, intervenciones y organizaciones</p>
+          <div class="grafico grafico--alto" id="g-instalacion" role="img" aria-label="Gráfico de dona: árboles plantados por tipo de instalación"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Detalle por barrio</h3>
+        <p class="nota">Ordenado por cantidad de árboles, con los filtros aplicados. Al final, los árboles que no se pudieron ubicar en un barrio.</p>
+        <div class="tabla-scroll">
+          <table id="tabla-barrios">
+            <caption class="solo-lectores">Árboles plantados por barrio, con la especie más plantada y la cantidad de especies</caption>
+            <thead>
+              <tr>
+                <th scope="col">Barrio</th>
+                <th scope="col" class="numero">Árboles</th>
+                <th scope="col" class="numero">% del total</th>
+                <th scope="col">Especie más plantada</th>
+                <th scope="col" class="numero">Especies</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER (igual en todos los tableros) ================ -->
+  <footer class="pie">
+    <div class="contenedor">
+
+      <div class="pie-fila pie-fila--superior">
+        <div class="pie-escudos">
+          <img src="assets/img/escudo-secretaria.png" alt="Río Cuarto Gobierno — Secretaría de Gestión y Participación Ciudadana">
+          <img src="assets/img/escudo-datos.png" alt="Datos Río Cuarto">
+        </div>
+        <div class="pie-acciones">
+          <button type="button" class="boton boton--secundario boton--pildora" data-abrir="modal-ia">
+            <span class="icono" aria-hidden="true">auto_awesome</span>
+            Río Cuarto IA
+          </button>
+          <!-- ODS: dejá en el modal solo los de TU tablero (y el meta "ods" del <head>). Si no se vincula a ninguno, borrá este botón y el modal. -->
+          <button type="button" class="boton boton--secundario boton--pildora" data-abrir="modal-ods">
+            <img src="assets/img/ods/ods-rueda.png" alt="" width="20" height="20">
+            Río Cuarto ODS
+          </button>
+        </div>
+      </div>
+
+      <div class="pie-fila pie-fila--inferior">
+        <div class="pie-textos">
+          <p><strong>Elaboración:</strong> Sec. Gestión y Participación Ciudadana · Dir. de Estadística, Control de Calidad y Procesos</p>
+          <p><strong>Fuente:</strong> Coordinación de Ambiente — Programa Forestando, planilla de registro 2026 (Vivero Municipal). Límites de barrios: capa de barrios estandarizados 2026 (vecinales de Río Cuarto).</p>
+        </div>
+        <nav class="enlaces-paginas" aria-label="Páginas de la plantilla">
+          <a href="guia-diseno.html">Sistema de diseño</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Modal: cómo se construyó el tablero con IA. -->
+  <dialog class="modal" id="modal-ia" aria-labelledby="modal-ia-titulo">
+    <div class="modal-cuerpo">
+      <header class="modal-cabecera">
+        <h2 id="modal-ia-titulo"><span class="icono" aria-hidden="true">auto_awesome</span> Río Cuarto IA</h2>
+        <form method="dialog"><button class="modal-cerrar" aria-label="Cerrar"><span class="icono" aria-hidden="true">close</span></button></form>
+      </header>
+      <h3 class="titulo-m">Declaración de uso de Inteligencia Artificial</h3>
+      <p>El desarrollo del presente trabajo contó con el apoyo de herramientas de inteligencia artificial generativa (GenAI) —proveedor: Anthropic; herramienta: Claude Code; lenguaje de programación: HTML, CSS y JavaScript; modelo: Claude Opus 5.5— para asistir en el armado del tablero (estructura, filtros, indicadores, gráficos y mapa coroplético), la conversión de la capa de barrios estandarizados 2026 (shapefile en POSGAR 98 / Gauss-Krüger faja 4) a GeoJSON y el procesamiento de la planilla de registro (asignación de cada plantación a su barrio a partir de las coordenadas, capa de puntos de plantación, unificación de nombres de especies y agregación, sin publicar datos de personas ni ubicaciones individuales). Quedan a cargo del equipo técnico el relevamiento y la carga de los datos de plantación, su publicación y la validación final de los contenidos e indicadores.</p>
+      <p>Los contenidos generados o asistidos por la herramienta fueron revisados, verificados y, cuando correspondió, modificados por los autores. Los autores asumen plena responsabilidad por el contenido final del trabajo.</p>
+    </div>
+  </dialog>
+
+  <!-- Modal: los ODS de este tablero. -->
+  <dialog class="modal" id="modal-ods" aria-labelledby="modal-ods-titulo">
+    <div class="modal-cuerpo">
+      <header class="modal-cabecera">
+        <h2 id="modal-ods-titulo"><img src="assets/img/ods/ods-rueda.png" alt="" width="28" height="28"> Río Cuarto ODS</h2>
+        <form method="dialog"><button class="modal-cerrar" aria-label="Cerrar"><span class="icono" aria-hidden="true">close</span></button></form>
+      </header>
+      <p>Este tablero contribuye al seguimiento de los siguientes Objetivos de Desarrollo Sostenible (ODS) de la Agenda 2030, en cumplimiento de la <a href="https://drive.google.com/file/d/1-JUX_knfakCrvlmDB0gHUXXLpbqkpIaY/view?usp=sharing" target="_blank" rel="noopener">Ordenanza N° 148/2021<span class="solo-lectores"> (se abre en una pestaña nueva)</span></a>:</p>
+      <ul class="ods-grilla">
+        <li><img src="assets/img/ods/ods-11.png" alt="ODS 11: Ciudades y comunidades sostenibles" width="240" height="240"></li>
+        <li><img src="assets/img/ods/ods-13.png" alt="ODS 13: Acción por el clima" width="240" height="240"></li>
+        <li><img src="assets/img/ods/ods-15.png" alt="ODS 15: Vida de ecosistemas terrestres" width="240" height="240"></li>
+      </ul>
+    </div>
+  </dialog>
+
+  <!-- El interruptor de tema y TU lógica. -->
+  <script src="js/tema.js"></script>
+  <script src="js/pie.js"></script>
+  <script src="js/vendor/echarts.min.js"></script>
+  <script src="js/graficos.js"></script>
+  <script src="js/vendor/leaflet/leaflet.js"></script>
+  <script src="js/mapa.js"></script>
+  <script src="js/tablero.js"></script>
+</body>
+</html>

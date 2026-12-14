@@ -1,0 +1,164 @@
+/* ==========================================================================
+   tablero.css — LOS ESTILOS PROPIOS DE TU TABLERO. Este archivo es tuyo.
+
+   Los otros CSS (tokens, base, componentes, iconos) son el sistema compartido
+   y salen iguales en todos los tableros del equipo. Cuando necesitás algo que
+   el sistema no tiene, va acá — no lo metas en componentes.css, porque eso
+   haría que tu tablero y el de tus compañeros dejen de ser el mismo diseño.
+
+   Este archivo se carga ÚLTIMO, así que puede ajustar cualquier cosa de los
+   anteriores sin pelearse con la especificidad.
+
+   DOS REGLAS, y son las mismas del resto del sistema:
+
+   1. Los colores salen de las variables de tokens.css (var(--marca),
+      var(--texto), etc.). Si necesitás un color que no existe, escribilo
+      igual pero avisá — puede que falte un token.
+   2. Si lo que escribís acá le sirve a todos (una tarjeta, un tipo de tabla),
+      comentalo en el equipo: eso se sube a componentes.css y deja de ser
+      tuyo para ser de todos.
+
+   Ejemplo — una variante de panel para este tablero:
+
+     .panel--destacado {
+       border-color: var(--marca);
+       border-width: 2px;
+     }
+   ========================================================================== */
+
+/* --- Arbolado urbano 2026 ------------------------------------------------ */
+
+/* El mapa es la pieza central: más alto que el estándar. */
+.mapa--alto {
+  height: 560px;
+}
+
+@media (max-width: 600px) {
+  .mapa--alto { height: 420px; }
+}
+
+.panel--mapa,
+.grilla {
+  margin-bottom: 16px;
+}
+
+/* El nombre del barrio puede ser largo: que el KPI no desborde. */
+.kpi .valor {
+  overflow-wrap: anywhere;
+}
+
+/* Encabezado de fila (el nombre del barrio): que se lea como dato, no como título de columna. */
+#tabla-barrios tbody th {
+  font-size: inherit;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--texto);
+  font-weight: 600;
+}
+
+/* Filas de la tabla con árboles que no se pudieron ubicar en un barrio. */
+#tabla-barrios tr.fila-sin-barrio th,
+#tabla-barrios tr.fila-sin-barrio td {
+  font-style: italic;
+  color: var(--texto-suave);
+}
+
+.aviso {
+  margin-bottom: 16px;
+}
+
+/* .aviso usa display:flex, que le gana al atributo hidden: se lo devolvemos. */
+.aviso[hidden] {
+  display: none;
+}
+
+/* Son casi 30 especies: el gráfico de barras horizontales necesita más alto. */
+#g-especies {
+  height: 680px;
+}
+
+/* --- Capa de puntos de plantación ------------------------------------------ */
+
+/* La casilla va alineada con los selects del filtro. */
+.filtro--casilla {
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.filtro--casilla label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: var(--alto-control);
+  font-size: 0.9rem;
+  color: var(--texto);
+  cursor: pointer;
+}
+
+.filtro--casilla input {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  accent-color: var(--serie-3);
+}
+
+/* Muestra del punto en la nota del mapa: mismo color que la capa. */
+.leyenda-puntos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.punto-muestra {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--serie-3);
+  border: 1px solid var(--superficie);
+  box-shadow: 0 0 0 1px var(--borde);
+}
+
+/* --- Header en verde institucional ----------------------------------------
+   Este tablero es de la Coordinación de Ambiente: el header va en el verde de la
+   paleta oficial (--serie-3 del modo claro) en vez del celeste de --marca. Solo
+   cambia el fondo del header; botones, enlaces y gráficos siguen con los tokens.
+   Contraste con el texto blanco: el verde oficial da 3,11:1 (el celeste oficial,
+   3,04:1) y el título califica como texto grande (base.css). En modo oscuro, el
+   verde del tema se mezcla con 30 % de negro (4,42:1; el celeste oscuro, 4,07:1).
+   (en oscuro --serie-3 es más claro, por eso se lo oscurece). */
+:root {
+  --encabezado-fondo: var(--serie-3);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --encabezado-fondo: color-mix(in srgb, var(--serie-3) 70%, black);
+  }
+}
+
+:root[data-tema="oscuro"] {
+  --encabezado-fondo: color-mix(in srgb, var(--serie-3) 70%, black);
+}
+
+.encabezado {
+  background: var(--encabezado-fondo);
+}
+
+/* --- Píldora "En proceso de auditoría" -------------------------------------
+   Variante de .estado (componentes.css) en el rosa institucional (--serie-4).
+   Como en todos los .estado, el color va al fondo y al punto y el texto queda en
+   --texto: el rosa como texto (o blanco sobre rosa puro, 3,2:1) no pasa AA. */
+.estado--auditoria {
+  --color-estado: var(--serie-4);
+  background: color-mix(in srgb, var(--serie-4) 20%, transparent);
+  border-color: color-mix(in srgb, var(--serie-4) 45%, transparent);
+  margin-left: 8px;
+  font-style: normal;
+  vertical-align: middle;
+}
+
+/* La fila va en cursiva y gris suave; la píldora no. */
+#tabla-barrios tr.fila-sin-barrio .estado--auditoria {
+  color: var(--texto);
+}

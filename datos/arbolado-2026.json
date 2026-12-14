@@ -1,0 +1,1612 @@
+{
+ "ejemplo": false,
+ "periodo": "2026",
+ "actualizado": "2026-12",
+ "fuente": "Planilla FORESTANDO, hoja 2026 (columnas Coordenadas, Especie, Cantidad e Instalación)",
+ "sin_ubicacion": "Sin coordenadas",
+ "fuera": "Fuera de los barrios",
+ "campos": {
+  "barrio": "barrio según la coordenada (igual que en barrios.geojson), o \"Sin coordenadas\" / \"Fuera de los barrios\"",
+  "especie": "nombre común unificado",
+  "instalacion": "tipo de instalación",
+  "cantidad": "árboles"
+ },
+ "filas": [
+  {
+   "barrio": "Aero Village",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Alberdi Norte",
+   "especie": "Crespón",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Alberdi Norte",
+   "especie": "Lapacho rosado",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Alberdi Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Alberdi Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 8
+  },
+  {
+   "barrio": "Alberdi Norte",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Alto Privado Norte",
+   "especie": "Crespón",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Alto Privado Norte",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Alto Privado Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 21
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Lagaña de perro",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Lapacho",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Banda Norte",
+   "especie": "Tipa",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Crespón",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Lapacho",
+   "instalacion": "Intervención",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Barrios Unidos",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 12
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Espinillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 50
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Lagaña de perro",
+   "instalacion": "Línea de vereda",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Lapacho rosado",
+   "instalacion": "Línea de vereda",
+   "cantidad": 27
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 22
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 20
+  },
+  {
+   "barrio": "Buena Vista",
+   "especie": "Varias especies",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Algarrobo",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Espinillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 8
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Cabrales (José Antonio y José Mario Cabral)",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Casanovas",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Casanovas",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Crespón",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Crespón",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Malva",
+   "instalacion": "Organizaciones",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 9
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 75
+  },
+  {
+   "barrio": "Centro",
+   "especie": "Varias especies",
+   "instalacion": "Organizaciones",
+   "cantidad": 15
+  },
+  {
+   "barrio": "Doctor Carlos Mayer",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Doctor Carlos Mayer",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Excuarteles",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fénix",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Fénix",
+   "especie": "Crespón",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fénix",
+   "especie": "Jacarandá",
+   "instalacion": "Organizaciones",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Fénix",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 15
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Acacia visco",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 66
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 30
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Algarrobo",
+   "instalacion": "Intervención",
+   "cantidad": 36
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Algarrobo",
+   "instalacion": "Organizaciones",
+   "cantidad": 353
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Caldén",
+   "instalacion": "Organizaciones",
+   "cantidad": 11
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Cina cina",
+   "instalacion": "Intervención",
+   "cantidad": 35
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Cina cina",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Espinillo",
+   "instalacion": "Intervención",
+   "cantidad": 86
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Espinillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 133
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Jacarandá",
+   "instalacion": "Intervención",
+   "cantidad": 13
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Lagaña de perro",
+   "instalacion": "Intervención",
+   "cantidad": 20
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 19
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Lapacho",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Malva",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Manzano de campo",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Manzano de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 18
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Moradillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 13
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Salvias",
+   "instalacion": "Organizaciones",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 18
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Sombra de toro",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Tala",
+   "instalacion": "Intervención",
+   "cantidad": 24
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Tala",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Tipa",
+   "instalacion": "Organizaciones",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Varias especies",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Fuera de los barrios",
+   "especie": "Varias especies",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "General Güemes",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 18
+  },
+  {
+   "barrio": "General Güemes",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 9
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 7
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "General Paz",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 7
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "Acacia visco",
+   "instalacion": "Intervención",
+   "cantidad": 105
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "Jacarandá",
+   "instalacion": "Intervención",
+   "cantidad": 5
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "No especificada",
+   "instalacion": "Intervención",
+   "cantidad": 20
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "General San Martín",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 410
+  },
+  {
+   "barrio": "Golf",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Golf",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Industrial",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 9
+  },
+  {
+   "barrio": "Industrial",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Ingeniero Manuel Pizarro",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 20
+  },
+  {
+   "barrio": "Ingeniero Manuel Pizarro",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 9
+  },
+  {
+   "barrio": "Ingeniero Manuel Pizarro",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Intendente Mójica",
+   "especie": "Jacarandá",
+   "instalacion": "Organizaciones",
+   "cantidad": 19
+  },
+  {
+   "barrio": "Intendente Mójica",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Intendente Mójica",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 12
+  },
+  {
+   "barrio": "Intendente Mójica",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Jardín",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Jardín",
+   "especie": "Prunus",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Cina cina",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Jardín Norte",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Juan Martín de Pueyrredón",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Juan Martín de Pueyrredón",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "La Agustina",
+   "especie": "Algarrobo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "La Agustina",
+   "especie": "Jacarandá",
+   "instalacion": "Intervención",
+   "cantidad": 42
+  },
+  {
+   "barrio": "La Agustina",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 5
+  },
+  {
+   "barrio": "La Agustina",
+   "especie": "Sauce criollo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "La Agustina",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 280
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Lagaña de perro",
+   "instalacion": "Intervención",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 14
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 13
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 20
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Las Delicias",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Jacarandá",
+   "instalacion": "Intervención",
+   "cantidad": 8
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Lapacho",
+   "instalacion": "Intervención",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Lapacho rosado",
+   "instalacion": "Intervención",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 24
+  },
+  {
+   "barrio": "Las Ferias",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Acacia visco",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Ceibo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Cina cina",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Lapacho",
+   "instalacion": "Intervención",
+   "cantidad": 11
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Lapacho",
+   "instalacion": "Organizaciones",
+   "cantidad": 11
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Liquidámbar",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Las Quintas",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Ceibo",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Cina cina",
+   "instalacion": "Organizaciones",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Espinillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Lapacho",
+   "instalacion": "Organizaciones",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Moradillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Las Quintas (El Bañado)",
+   "especie": "Tala",
+   "instalacion": "Organizaciones",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 8
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Leandro N. Alem",
+   "especie": "Varias especies",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Lomitas de Oro",
+   "especie": "No especificada",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Acacia visco",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Cina cina",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Lagaña de perro",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Lapacho rosado",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 9
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "Nueva Argentina",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Once de Noviembre",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Parque Alihuén",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Parque Bimaco",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Parque Bimaco",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 11
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 17
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 37
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Prunus",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Peirano",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Pueblo Alberdi",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 12
+  },
+  {
+   "barrio": "Pueblo Alberdi",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Pueblo Nuevo",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Pueblo Nuevo",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Quintitas Golf",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Residencial Castelli I",
+   "especie": "Álamo negro",
+   "instalacion": "Intervención",
+   "cantidad": 100
+  },
+  {
+   "barrio": "Residencial Castelli I",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 13
+  },
+  {
+   "barrio": "Residencial Norte",
+   "especie": "Acacia visco",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Residencial Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Roque Sáenz Peña",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Roque Sáenz Peña",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Roque Sáenz Peña",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "S/D N.º 2 - Sector B Banda Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "S/D N.º 3 - Sector A Alberdi",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "S/D N.º 4 - Sector C Centro",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "S/D N.º 4 - Sector C Centro",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 14
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Algarrobo",
+   "instalacion": "Organizaciones",
+   "cantidad": 10
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Cina cina",
+   "instalacion": "Intervención",
+   "cantidad": 100
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Manzano de campo",
+   "instalacion": "Intervención",
+   "cantidad": 200
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Moradillo",
+   "instalacion": "Intervención",
+   "cantidad": 150
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Prunus",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "S/D N.º 5 - Sector B Banda Norte",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 150
+  },
+  {
+   "barrio": "San Antonio de Padua",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "San Antonio de Padua",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "San Eduardo",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Aguaribay",
+   "instalacion": "Organizaciones",
+   "cantidad": 1
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 15
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Lagaña de perro",
+   "instalacion": "Organizaciones",
+   "cantidad": 7
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 7
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 1
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 9
+  },
+  {
+   "barrio": "San José de Calasanz",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 25
+  },
+  {
+   "barrio": "San Pablo",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Santa Rosa",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Santa Teodora",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Acacia visco",
+   "instalacion": "Línea de vereda",
+   "cantidad": 6
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Aguaribay",
+   "instalacion": "Intervención",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Algarrobo",
+   "instalacion": "Intervención",
+   "cantidad": 42
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Algarrobo",
+   "instalacion": "Organizaciones",
+   "cantidad": 530
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Espinillo",
+   "instalacion": "Intervención",
+   "cantidad": 18
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Espinillo",
+   "instalacion": "Organizaciones",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Jacarandá",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Lagaña de perro",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Lapacho",
+   "instalacion": "Intervención",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Lapacho",
+   "instalacion": "Línea de vereda",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Pasionaria",
+   "instalacion": "Intervención",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 18
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Sen de campo",
+   "instalacion": "Intervención",
+   "cantidad": 11
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Sen de campo",
+   "instalacion": "Organizaciones",
+   "cantidad": 285
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Tala",
+   "instalacion": "Intervención",
+   "cantidad": 10
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Tala",
+   "instalacion": "Organizaciones",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Tipa",
+   "instalacion": "Intervención",
+   "cantidad": 3
+  },
+  {
+   "barrio": "Sin coordenadas",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 8
+  },
+  {
+   "barrio": "Tiro Federal",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 5
+  },
+  {
+   "barrio": "Valacco",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Valacco",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Intervención",
+   "cantidad": 12
+  },
+  {
+   "barrio": "Valacco",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Valacco",
+   "especie": "Sen de campo",
+   "instalacion": "Línea de vereda",
+   "cantidad": 1
+  },
+  {
+   "barrio": "Villa Dalcar",
+   "especie": "Aguaribay",
+   "instalacion": "Línea de vereda",
+   "cantidad": 4
+  },
+  {
+   "barrio": "Villa Dalcar",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Línea de vereda",
+   "cantidad": 42
+  },
+  {
+   "barrio": "Villa Dalcar",
+   "especie": "Pezuña de vaca",
+   "instalacion": "Organizaciones",
+   "cantidad": 2
+  },
+  {
+   "barrio": "Villa Dalcar",
+   "especie": "Varias especies",
+   "instalacion": "Intervención",
+   "cantidad": 25
+  }
+ ]
+}
